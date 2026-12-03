@@ -1,33 +1,7 @@
+import sys as _uac_sys
+_uac_sys.path.insert(0, '/srv/ccil/services')
+from session_hub import get_or_create_session, append_message, close_session_and_report, export_session_all_formats, pop_tg_msg_ids_for_cleanup, rename_session
 from pathlib import Path
-
-def _render_swp_panel():
-    import sys as _s
-    _s.path.insert(0, "/srv/ccil/services/swp/funcs")
-    from swp_ledger import list_ledger
-    from swp_accounts import list_accounts
-    rows = list_ledger(limit=8)
-    accs = list_accounts()
-    tot_kb = round(sum(r["size_bytes"] for r in rows) / 1024, 1)
-    lines = [
-        f"📦 <b>[مدیریت مرکزی فایل‌ها و اکانت‌ها · SWP]</b>",
-        f"📊 <b>فایل‌های اخیر:</b> {len(rows)} ({tot_kb} KB) | 🔑 <b>اکانت‌ها:</b> {len(accs)}\n",
-        "<b>🔌 اکانت‌های متصل:</b>"
-    ]
-    for a in accs:
-        st_icon = "🟢" if a.get("token_ready") else "🟡 (نیازمند توکن)"
-        tgt = a.get("config", {}).get("repo") or a.get("config", {}).get("folder_id") or a.get("config", {}).get("endpoint") or "-"
-        lines.append(f"• <code>{a['alias']}</code> ({a['provider']}) → <code>{tgt}</code> {st_icon}")
-    lines.append("\n<b>📁 آخرین فایل‌های ثبت‌شده:</b>")
-    for r in rows[:6]:
-        kb = round(r["size_bytes"] / 1024, 1)
-        lines.append(f"• <code>#{r['id']}</code> [<b>{r['agent']}</b>] <code>{Path(r['file_path']).name}</code> ({kb}KB · {r['policy']})")
-    if not rows:
-        lines.append("<i>هنوز فایلی ثبت نشده است.</i>")
-    kb = {"inline_keyboard": [
-        [{"text": "🔄 اجرای سینک SWP", "callback_data": "uac:swp:sync"}, {"text": "🔄 بروزرسانی", "callback_data": "uac:swp:list"}],
-        [{"text": "🏠 خانه", "callback_data": "uac:menu:home"}]
-    ]}
-    return "\n".join(lines), kb
 
 import json, re, sys
 from datetime import datetime, timezone
@@ -69,7 +43,30 @@ def handle_webhook(body: dict):
         mid = (cb.get("message") or {}).get("message_id")
         p = (cb.get("data", "") + "::::::").split(":")
         tg_call("answerCallbackQuery", {"callback_query_id": cb.get("id")})
-        if cid == ADMIN_ID and p[0] == "uac":
+        if cid == ADMIN_ID and p[0] == "ses":
+            act = p[1] if len(p) > 1 else ""
+            sid = p[2] if len(p) > 2 else ""
+            if act == "pdf":
+                ex = export_session_all_formats(sid)
+                fp = ex.get("pdf") or ex.get("md")
+                if fp and Path(fp).exists():
+                    tg_send_document(cid, fp, f"📄 آرشیو نشست UAC /s-{sid}")
+            elif act == "raw":
+                ex = export_session_all_formats(sid)
+                for k_ext in ("md", "json"):
+                    fp = ex.get(k_ext)
+                    if fp and Path(fp).exists():
+                        tg_send_document(cid, fp, f"📦 فایل {k_ext.upper()} نشست /s-{sid}")
+            elif act == "clean":
+                mids = pop_tg_msg_ids_for_cleanup(sid)
+                for m_del in mids:
+                    tg_call("deleteMessage", {"chat_id": cid, "message_id": m_del})
+                tg_call("sendMessage", {"chat_id": cid, "text": f"🧹 صفحه چت UAC برای نشست <code>/s-{sid}</code> پاکسازی شد (تاریخچه سرور محفوظ است).", "parse_mode": "HTML"})
+            elif act == "ren":
+                _set_ui_state(f"ses_ren:{sid}")
+                tg_call("sendMessage", {"chat_id": cid, "text": f"✏️ عنوان جدید نشست <code>/s-{sid}</code> را بفرستید:", "parse_mode": "HTML"})
+            return
+        elif cid == ADMIN_ID and p[0] == "uac":
             _set_ui_state("")
             if p[1] == "menu":
                 t, kb = render_channels() if p[2] == "channels" else render_home()
@@ -147,11 +144,6 @@ def handle_webhook(body: dict):
                 lbl_map = {1: "🟢 مجاز", 2: "🔵 پرسیدن", 3: "🟡 یادگیری"}
                 t = f"✅ سطح دسترسی <code>{p[3]}</code> برای ایجنت <b>{p[2]}</b> به <b>{lbl_map.get(st_val, st_val)}</b> ارتقا یافت."
                 kb = {"inline_keyboard": [[{"text": "🔧 مشاهده ماتریس ایجنت", "callback_data": f"uac:ag:{p[2]}:indep"}, {"text": "🏠 خانه", "callback_data": "uac:menu:home"}]]}
-            elif p[1] == "swp":
-                if p[2] == "sync":
-                    from .swp_runner import run_swp_cycle
-                    run_swp_cycle()
-                t, kb = _render_swp_panel()
             elif p[1] == "jit" and p[5]:
                 act, ag, prm, rqid = p[2], p[3], p[4], p[5]
                 conn = get_db()
@@ -248,6 +240,11 @@ def handle_webhook(body: dict):
     mtxt = (msg.get("text") or "").strip()
     if cid == ADMIN_ID and mtxt:
         awaiting = _get_ui_state()
+        if awaiting.startswith("ses_ren:") and mtxt and not mtxt.startswith("/"):
+            _set_ui_state("")
+            rsid = awaiting.split(":", 1)[1]
+            rename_session(rsid, mtxt)
+            tg_call("sendMessage", {"chat_id": cid, "text": f"✅ عنوان نشست <code>/s-{rsid}</code> به <b>{mtxt}</b> تغییر یافت.", "parse_mode": "HTML"}); return
         if awaiting == "jump" and mtxt.isdigit():
             _set_ui_state("")
             t, kb = render_logs(int(mtxt))
@@ -272,6 +269,10 @@ def handle_webhook(body: dict):
             return
         _set_ui_state("")
 
+        if mtxt in ("/close", "/end", "پایان نشست"):
+            ses = get_or_create_session("uac", mtxt)
+            rep_t, rep_kb = close_session_and_report(ses["session_id"])
+            tg_call("sendMessage", {"chat_id": cid, "text": rep_t, "parse_mode": "HTML", "reply_markup": rep_kb}); return
         if mtxt in ("/start", "/panel", "پنل", "پنل مدیر", "خانه"):
             t, kb = render_home(); tg_call("sendMessage", {"chat_id": cid, "text": t, "parse_mode": "HTML", "reply_markup": kb}); return
         if mtxt.startswith("/notif"):
@@ -314,5 +315,9 @@ def handle_webhook(body: dict):
             tg_call("sendChatAction", {"chat_id": cid, "action": "typing"})
             rep = msg.get("reply_to_message") or {}
             rep_txt = (rep.get("text") or rep.get("caption") or "").strip()
+            ses = get_or_create_session("uac", mtxt)
+            append_message(ses["session_id"], "User", mtxt, tg_msg_id=msg.get("message_id"))
             ans = run_conscious_agent("UAC-Guardian-Advisor", cid, mtxt, reply_context=rep_txt)
-            tg_call("sendMessage", {"chat_id": cid, "text": ans})
+            sr = tg_call("sendMessage", {"chat_id": cid, "text": f"{ans}\n\n🗂 <i>نشست /s-{ses['session_id']}</i>", "parse_mode": "HTML"})
+            sent_mid = ((sr or {}).get("result") or {}).get("message_id")
+            append_message(ses["session_id"], "UAC", ans, tg_msg_id=sent_mid)

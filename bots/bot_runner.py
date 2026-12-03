@@ -327,39 +327,24 @@ def handle_update(upd: dict, st: dict):
         tg("sendMessage", {"chat_id": cid, "text": f"✅ عنوان نشست <code>/s-{rsid}</code> به <b>{txt}</b> تغییر یافت.", "parse_mode": "HTML"})
         return
 
-    # گارد Intent Router: پیام‌های طولانی (>10 کلمه) مستقیم به صف پردازش می‌روند تا کلمات تصادفی پنل باز نکنند
-    if len(txt.split()) > 10 and not txt.startswith("/"):
-        bot_tag = roster.get("bot", BOT_DIR.name)
-        cyc = get_current_cycle_info()
-        ses = get_or_create_session(bot_tag, txt)
-        append_message(ses["session_id"], "User", txt)
-        enqueue_to_muse(f"{bot_tag}:{st['active_agent']}", cid, f"[{bot_tag} -> {st['active_agent']}] {txt}")
-        tg("sendMessage", {
-            "chat_id": cid,
-            "text": (
-                f"⚡ <b>مسیر سریع (Forge • 9Router) فعال شد</b> | نشست <code>/s-{ses['session_id']}</code>\n"
-                f"👁️ <i>رونوشت جلسه در صف نظارت <b>codr0 (موسز)</b> ثبت شد.</i>\n"
-                f"🔄 <b>سیکل فعلی:</b> <code>#{cyc['cycle']}/56</code> ({cyc['window']} • {cyc['rem_min']}m مانده) | پاسخ آنی: <code>~{cyc['eta_str']}</code>"
-            ),
-            "parse_mode": "HTML"
-        })
-        return
-
-    # 3. حالت Action-First: ارسال مستقیم متن/توضیحات به هسته اجرایی بدون مزاحمت منو
-    bot_tag = roster.get("bot", BOT_DIR.name)
+    # 3. حالت Action-First: ارسال یکپارچه پیام‌ها + ثبت message_id برای پاکسازی
+    bot_tag = roster.get('bot', BOT_DIR.name)
     cyc = get_current_cycle_info()
     ses = get_or_create_session(bot_tag, txt)
-    append_message(ses["session_id"], "User", txt)
+    append_message(ses['session_id'], 'User', txt, tg_msg_id=msg.get('message_id'))
     enqueue_to_muse(f"{bot_tag}:{st['active_agent']}", cid, f"[{bot_tag} -> {st['active_agent']}] {txt}")
-    tg("sendMessage", {
-        "chat_id": cid,
-        "text": (
+    rr = tg('sendMessage', {
+        'chat_id': cid,
+        'text': (
             f"⚡ <b>مسیر سریع (Forge • 9Router) فعال شد</b> | نشست <code>/s-{ses['session_id']}</code>\n"
-            f"👁️ <i>رونوشت جلسه در صف نظارت <b>codr0 (موسز)</b> ثبت شد؛ هر زمان بیدار باشد گفتگو را بررسی و نظر تکمیلی می‌دهد.</i>\n"
+            f"👁️ <i>رونوشت جلسه در صف نظارت <b>codr0 (موسز)</b> ثبت شد.</i>\n"
             f"🔄 <b>سیکل فعلی:</b> <code>#{cyc['cycle']}/56</code> ({cyc['window']} • {cyc['rem_min']}m مانده) | پاسخ آنی: <code>~{cyc['eta_str']}</code>"
         ),
-        "parse_mode": "HTML"
+        'parse_mode': 'HTML'
     })
+    rmid = ((rr or {}).get('result') or {}).get('message_id')
+    if rmid:
+        append_message(ses['session_id'], 'System', 'receipt', tg_msg_id=rmid)
 
 def main():
     tg("deleteWebhook", {"drop_pending_updates": False})

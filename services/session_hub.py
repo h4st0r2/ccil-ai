@@ -225,3 +225,20 @@ def close_session_and_report(sid: str) -> tuple:
         ]
     ]}
     return txt, kb
+
+
+def build_cross_bot_handoff_card(sid: str, target_team: str) -> str:
+    """کارت اطلاع‌رسانی برای بات تیم مقابل بدون جابه‌جا کردن چت کاربر"""
+    conn = _db()
+    row = conn.execute("SELECT * FROM unified_sessions WHERE session_id=?", (sid,)).fetchone()
+    conn.close()
+    if not row:
+        return ""
+    status_fa = "🟢 در حال انجام" if row["status"] == "ACTIVE" else "🏁 بسته شده"
+    return (
+        f"🔗 <b>[اطلاع‌رسانی نشست مشترک • <code>/s-{sid}</code>]</b>\n"
+        f"🏷 <b>عنوان:</b> {row['title']}\n"
+        f"📍 <b>بات میزبان مکالمه:</b> <code>{row['primary_bot']}</code> (تیم شما: <code>{target_team}</code>)\n"
+        f"📌 <b>وضعیت فعلی:</b> {status_fa} | <b>تعداد پیام‌ها:</b> {row['msg_count']}\n"
+        f"ℹ️ <i>این مکالمه به‌صورت یکتا در سرور ذخیره شده، در آمار مانیتورینگ تیم شما لحاظ می‌شود و نیازی به تغییر بات نیست.</i>"
+    )
