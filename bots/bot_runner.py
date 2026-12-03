@@ -13,7 +13,7 @@ from shared.brain import enqueue_to_muse
 
 BOT_DIR = Path(os.environ["BOT_DIR"])
 TOKEN = os.environ["BOT_TOKEN"]
-ADMIN_ID = int(os.environ.get("ADMIN_ID", "123456789"))
+ADMIN_ID = int(os.environ.get("ADMIN_ID", "274004907"))
 STATE_FILE = BOT_DIR / "state.json"
 
 NAV_WORDS = ("پنل", "منو", "منوی", "بخش", "ابزار", "سوپر", "panel", "menu")
@@ -317,6 +317,32 @@ def handle_update(upd: dict, st: dict):
         ses = get_or_create_session(bot_tag, txt)
         rep_t, rep_kb = close_session_and_report(ses["session_id"])
         tg("sendMessage", {"chat_id": cid, "text": rep_t, "parse_mode": "HTML", "reply_markup": rep_kb})
+        return
+
+    if st.get("awaiting_rename_sid") and txt and not txt.startswith("/"):
+        rsid = st.pop("awaiting_rename_sid")
+        save_state(st)
+        from session_hub import rename_session
+        rename_session(rsid, txt)
+        tg("sendMessage", {"chat_id": cid, "text": f"✅ عنوان نشست <code>/s-{rsid}</code> به <b>{txt}</b> تغییر یافت.", "parse_mode": "HTML"})
+        return
+
+    # گارد Intent Router: پیام‌های طولانی (>10 کلمه) مستقیم به صف پردازش می‌روند تا کلمات تصادفی پنل باز نکنند
+    if len(txt.split()) > 10 and not txt.startswith("/"):
+        bot_tag = roster.get("bot", BOT_DIR.name)
+        cyc = get_current_cycle_info()
+        ses = get_or_create_session(bot_tag, txt)
+        append_message(ses["session_id"], "User", txt)
+        enqueue_to_muse(f"{bot_tag}:{st['active_agent']}", cid, f"[{bot_tag} -> {st['active_agent']}] {txt}")
+        tg("sendMessage", {
+            "chat_id": cid,
+            "text": (
+                f"⚡ <b>مسیر سریع (Forge • 9Router) فعال شد</b> | نشست <code>/s-{ses['session_id']}</code>\n"
+                f"👁️ <i>رونوشت جلسه در صف نظارت <b>codr0 (موسز)</b> ثبت شد.</i>\n"
+                f"🔄 <b>سیکل فعلی:</b> <code>#{cyc['cycle']}/56</code> ({cyc['window']} • {cyc['rem_min']}m مانده) | پاسخ آنی: <code>~{cyc['eta_str']}</code>"
+            ),
+            "parse_mode": "HTML"
+        })
         return
 
     # 3. حالت Action-First: ارسال مستقیم متن/توضیحات به هسته اجرایی بدون مزاحمت منو

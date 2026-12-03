@@ -9,7 +9,9 @@ def get_current_cycle_info() -> dict:
     now = datetime.now(TEHRAN_TZ)
     # محاسبه سیکل ۳ ساعته از شروع هفته (شنبه 00:00 تهران) -> ۱ تا ۵۶
     days_since_sat = (now.weekday() - 5) % 7
-    week_start = (now - timedelta(days=days_since_sat)).replace(hour=0, minute=0, second=0, microsecond=0)
+    week_start = (now - timedelta(days=days_since_sat)).replace(hour=20, minute=2, second=0, microsecond=0)
+    if now < week_start:
+        week_start -= timedelta(days=7)
     elapsed_sec = max(0.0, (now - week_start).total_seconds())
     cycle_num = min(56, int(elapsed_sec // 10800) + 1)
     cycle_start = week_start + timedelta(hours=(cycle_num - 1) * 3)
