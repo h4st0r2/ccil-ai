@@ -8,6 +8,8 @@ CFG_FILE = SWP_DIR / "swp_config.json"
 STATE_FILE = SWP_DIR / "swp_state.json"
 OFFLOAD_INBOX = SWP_DIR / "offload" / "inbox"
 TEHRAN_TZ = timezone(timedelta(hours=3, minutes=30))
+sys.path.insert(0, "/srv/ccil/services/swp")
+from vault import vault_manager
 def _ensure_yearly_history_repo(cfg: dict) -> dict:
     import sqlite3
     from datetime import datetime, timezone
