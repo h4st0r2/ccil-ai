@@ -1,3 +1,6 @@
+import json
+from pathlib import Path
+CFG_FILE = Path("/srv/ccil/services/swp/swp_config.json")
 def _ensure_yearly_history_repo(cfg: dict) -> dict:
     import sqlite3
     from datetime import datetime, timezone
