@@ -1,8 +1,0 @@
-{
-  "bot": "codr-bot",
-  "agents": [
-    "muss/planner",
-    "muss/codr",
-    "muss/dbugr"
-  ]
-}
