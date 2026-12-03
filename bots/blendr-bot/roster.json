@@ -1,7 +1,0 @@
-{
-  "bot": "Blendr",
-  "agents": [
-    "muss/file_ops",
-    "muss/img_studio"
-  ]
-}
