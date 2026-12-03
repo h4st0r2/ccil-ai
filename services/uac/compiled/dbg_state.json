@@ -1,0 +1,9 @@
+{
+  "mode": "dbugr(root)",
+  "project_scope": "/srv/ccil/muss/spokesperson",
+  "protected_paths": [
+    "/srv/ccil/services/uac",
+    "/srv/ccil/services/swp",
+    "/srv/ccil/registry"
+  ]
+}

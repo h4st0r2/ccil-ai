@@ -1,0 +1,1541 @@
+{
+  "ts": "2026-12-02T18:26:38.953050+00:00",
+  "service_errors": {
+    "ccil-uac": [
+      "Dec 02 18:25:29 mere-cat.aeza.network python3[3066876]:     response = self.parent.error(",
+      "Dec 02 18:25:29 mere-cat.aeza.network python3[3066876]:   File \"/usr/lib/python3.12/urllib/request.py\", line 559, in error",
+      "Dec 02 18:25:29 mere-cat.aeza.network python3[3066876]:   File \"/usr/lib/python3.12/urllib/request.py\", line 639, in http_error_default",
+      "Dec 02 18:25:29 mere-cat.aeza.network python3[3066876]:     raise HTTPError(req.full_url, code, msg, hdrs, fp)",
+      "Dec 02 18:25:29 mere-cat.aeza.network python3[3066876]: urllib.error.HTTPError: HTTP Error 401: Unauthorized"
+    ],
+    "openmausbot": [
+      "Dec 02 18:12:39 mere-cat.aeza.network openmausbot[3064503]: MausBot 0.1.187 · server \"mere-cat.aeza.network\"",
+      "Dec 02 18:12:39 mere-cat.aeza.network openmausbot[3064503]: data: /srv/ccil/openmausbot-data",
+      "Dec 02 18:12:39 mere-cat.aeza.network openmausbot[3064503]: browser engine: unavailable (agent-browser is not installed on this machine yet)",
+      "Dec 02 18:12:40 mere-cat.aeza.network openmausbot[3064503]: Reach    https://chat.ykno.ir   ✓ answers as this server (06:12 PM)",
+      "Dec 02 18:12:40 mere-cat.aeza.network openmausbot[3064503]: Get a pairing code: openmausbot pair"
+    ]
+  },
+  "r9_quota": {
+    "ok": true,
+    "total_accounts": 189,
+    "active_accounts": 189,
+    "rate_limited_accounts": 0,
+    "combos_count": 4,
+    "providers": [
+      {
+        "id": "0a3af93e-c25e-4e73-8dde-1dfe5735350d",
+        "provider": "openrouter",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "524231e3-2776-4b0c-9831-04273ac560e7",
+        "provider": "openrouter",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1f91e39b-d591-45b6-bcfa-9048d67b5174",
+        "provider": "openrouter",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "7f0476a1-76cb-49e1-8723-93f4f2645902",
+        "provider": "openrouter",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "38e63ade-3944-4e2f-b10f-83bca17bba46",
+        "provider": "openrouter",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ab917b3a-15df-40f5-a208-4b12fd3ef435",
+        "provider": "openrouter",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "24884f1b-7667-4a2c-b196-7b47fc8a2e48",
+        "provider": "openrouter",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "fb966a02-a980-4bad-8832-56fbefea4151",
+        "provider": "openrouter",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d50e47ff-e8fa-49f6-ad74-d27f75c58e4f",
+        "provider": "openrouter",
+        "name": "Key 9",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e4db6662-31cf-40d4-b07b-f42b82a87837",
+        "provider": "openrouter",
+        "name": "Key 10",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3704f6f7-d417-48f4-920a-fa05f7be5318",
+        "provider": "openrouter",
+        "name": "Key 11",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ae5254db-df26-43ee-877e-96ca6233a11c",
+        "provider": "openrouter",
+        "name": "Key 12",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "206c09b0-afc3-45b7-a591-d1807cdb1726",
+        "provider": "openrouter",
+        "name": "Key 13",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1748269f-1135-4ffa-be95-d6bac6cd9f66",
+        "provider": "openrouter",
+        "name": "Key 14",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b004b9b7-9742-40f7-bb32-230c69164593",
+        "provider": "openrouter",
+        "name": "Key 15",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e9126aa1-ac26-491d-a698-547581b148ca",
+        "provider": "openrouter",
+        "name": "Key 16",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "0a762a5d-796d-4fb5-b8e3-d30cbb6846e4",
+        "provider": "openrouter",
+        "name": "Key 17",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "34afc1e5-1502-485b-8963-4977c3ec95a1",
+        "provider": "openrouter",
+        "name": "Key 18",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "51b2bda8-8060-4c17-b811-e8f3ee5f22d7",
+        "provider": "openrouter",
+        "name": "Key 19",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "25956fb9-c011-4095-9429-e9e049de5550",
+        "provider": "openrouter",
+        "name": "Key 20",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b2e5e79d-ef80-467c-95e2-d29cc05b7873",
+        "provider": "openrouter",
+        "name": "Key 21",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "40c33b69-1dda-4613-8a99-324c25929840",
+        "provider": "openrouter",
+        "name": "Key 22",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "7cc473cc-0d70-4690-b2ac-d8e34a3d4b44",
+        "provider": "openrouter",
+        "name": "Key 23",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4624742f-8dfc-4933-8edd-3c8a4c75a0ee",
+        "provider": "openrouter",
+        "name": "Key 24",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d3774a4e-5a09-4785-975f-aa6e8368f92f",
+        "provider": "openrouter",
+        "name": "Key 25",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "fd6dfaaa-003f-461a-b355-0de56846b02a",
+        "provider": "openrouter",
+        "name": "Key 26",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "de368e93-cad7-4655-bac6-83740074f3eb",
+        "provider": "openrouter",
+        "name": "Key 27",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4df24af6-243d-4a70-9fd1-502fc97c553f",
+        "provider": "openrouter",
+        "name": "Key 28",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ca6f402c-63ae-4313-a919-7f1026a0c69b",
+        "provider": "openrouter",
+        "name": "Key 29",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "5b860eaf-20fc-4d3a-90d8-62ee8ce58c5f",
+        "provider": "openrouter",
+        "name": "Key 30",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e8c553b0-4a83-4a31-a6cb-ebd9423633ab",
+        "provider": "openrouter",
+        "name": "Key 31",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "746fbcf0-d4a8-43dd-b59f-b1c96b474dc1",
+        "provider": "openrouter",
+        "name": "Key 32",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b5882d46-60c7-459f-945c-7f99bf757eb2",
+        "provider": "openrouter",
+        "name": "Key 33",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "7b88bb8c-0a99-45f1-9626-16eaff9e51be",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3685ca06-d0e4-4fbd-9d76-95c9833586e8",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cfe3710b-50b9-457a-959b-305f858c611c",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "41bc5cbb-b8de-413d-8a9b-3f86fe950906",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d7275060-12fd-46a1-9404-44d14fcc8f66",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "910f031c-d348-4be0-8e75-8665b563c857",
+        "provider": "openai-compatible-responses-cc0234b8-eabc-4cfc-855f-a0ed0cd5e1ae",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "350d9972-b318-45c4-a903-343bc4b45313",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "65c86308-3411-4ed4-9ad5-75cc106272b7",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "bfce3190-7f9b-4396-b498-46a0662b2ddc",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ad6ce5da-b7ea-443a-90a1-8fb89a78769c",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6433cc8f-14fe-4493-adc5-2dd4dd3d8173",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "69634365-f3e3-4c4d-8c7d-4ffed297bf3a",
+        "provider": "openai-compatible-chat-cfa4fa82-cd4f-4891-bfa0-c46c27342b56",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "39914aab-0d12-4d20-a802-f6bcbc2e777b",
+        "provider": "groq",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cb51cd78-f046-419c-84d5-0108be57198a",
+        "provider": "groq",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d4545112-6822-4fd3-a9a5-63ed42fbd2ba",
+        "provider": "groq",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "52ffaf2a-88e7-462f-ab51-509fa6a1f8ec",
+        "provider": "groq",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e6eb20f6-52c4-4c08-8ed7-6452777dfbea",
+        "provider": "groq",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ae2a9e27-f8ac-4752-91e6-e12bc55846eb",
+        "provider": "groq",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "000112d5-d11b-4bfc-ad96-4bde86b2b399",
+        "provider": "groq",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "9c728679-f4b7-496a-bb7a-c068141b12b0",
+        "provider": "groq",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "c4f37c1d-6155-4e67-9c31-cc8b5d71e781",
+        "provider": "groq",
+        "name": "Key 9",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "164b9367-1133-4116-ab7b-ca531bdd5f15",
+        "provider": "groq",
+        "name": "Key 10",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "0ac87db7-9ae1-4ecd-8808-583424e682b4",
+        "provider": "groq",
+        "name": "Key 11",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ddf4389f-3e17-4b2b-a654-6936cd5a1bf9",
+        "provider": "groq",
+        "name": "Key 12",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3bdc670a-5287-4157-8ce8-3243911f36a7",
+        "provider": "groq",
+        "name": "Key 13",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a4fdb4be-6a49-4369-b83d-00c52205763f",
+        "provider": "groq",
+        "name": "Key 14",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4758d40c-59e5-4eac-94bc-14b464815f06",
+        "provider": "groq",
+        "name": "Key 15",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e0bbd9ca-0a6f-4411-816d-f1b90f6b7aad",
+        "provider": "groq",
+        "name": "Key 16",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a871d59e-8aae-4f60-b27a-7300f79f2e7e",
+        "provider": "groq",
+        "name": "Key 17",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a2be18cb-d2f6-40e5-af06-71487df1161a",
+        "provider": "groq",
+        "name": "Key 18",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "edc40374-3f4f-4cac-9d44-1cba55cb8538",
+        "provider": "groq",
+        "name": "Key 19",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b6d93208-5d5b-47dd-bde8-3f75596d40dc",
+        "provider": "groq",
+        "name": "Key 20",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "708d64c1-9bab-4bbf-8aa1-09c44a31c43a",
+        "provider": "groq",
+        "name": "Key 21",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6d0e0006-044a-4c64-b862-41ae9c9f95b6",
+        "provider": "groq",
+        "name": "Key 22",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a4fc6d94-ba8a-429d-b0b1-1f541b876db4",
+        "provider": "groq",
+        "name": "Key 23",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "9ee5cc73-7a2c-423e-b30e-f5b66416ca95",
+        "provider": "groq",
+        "name": "Key 24",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "c5043b34-de41-44eb-88ec-c606863c53ba",
+        "provider": "groq",
+        "name": "Key 25",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "8fa69022-f529-44d9-9f90-e5422cd06fb4",
+        "provider": "groq",
+        "name": "Key 26",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a64e4aef-aa5c-441f-a03a-edce5fe4d747",
+        "provider": "groq",
+        "name": "Key 27",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2618ee55-1c25-4192-80cd-fc1fcb185f3e",
+        "provider": "groq",
+        "name": "Key 28",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "77e162f1-e5fb-4583-851e-624d7df11f4d",
+        "provider": "groq",
+        "name": "Key 29",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3c568640-87e2-4917-bf44-b19bd04c1496",
+        "provider": "groq",
+        "name": "Key 30",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d920c4a0-35c6-4a30-b334-fffa45c7a4ec",
+        "provider": "groq",
+        "name": "Key 31",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "66e00d80-6609-42a6-a817-c043fd052577",
+        "provider": "groq",
+        "name": "Key 32",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "543bf7b9-6963-4f85-8f09-65bf4b6f0fa9",
+        "provider": "groq",
+        "name": "Key 33",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "49f507ac-cd66-4259-a38f-ec1114e8479a",
+        "provider": "openai-compatible-chat-7a11dd18-d356-41d4-9aef-0f872fbab621",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2f72530d-32f1-499c-bc8e-e6650a75ecb5",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "31353b56-a23f-4f25-a8a8-b44ff33d9006",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "78c4d17d-d21d-45fa-9ba3-0d8f3938952e",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "848a9562-8ff9-4b26-80e9-d770396acbbd",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6e26d1e0-bcdc-4bdd-81e1-bb2165b2d102",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "51add378-e264-4492-8367-050994c0fe7b",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a043051e-c8af-43a8-b13a-34f61f621b32",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "aa6b7efa-8b7c-4701-9633-00317f073596",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1b976b4a-f3b7-4816-a5b4-df7745ad1c30",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 9",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "c9664195-eac5-41a7-a63c-f1a88d1c060c",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 10",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "07c57adc-74a3-4191-b0db-77240b232931",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 11",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "577664b9-22a1-4296-818a-8c6fd71158de",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 12",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1d5c248f-580a-4ae9-af63-9f335cd78a86",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 13",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d1a6735d-a77a-4da8-b920-471f89ea81fe",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 14",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cca3ff6e-e8fe-4b96-8cfa-f2f3caf089ce",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 15",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b454de07-8e4b-49d5-b1a5-be2be9b78183",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 16",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b52b4a6c-cd7b-46ec-8135-37ee43e85437",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 17",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "f4add17e-1c83-47c3-ae04-4d0d2614c20c",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 18",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "95df6340-7a79-4fee-9368-7f8a06773f09",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 19",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2961c5ca-caed-437b-9568-c41aa2831461",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 20",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "5143a9af-4033-4f81-9280-e666911b5b18",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 21",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "eec8276e-9e44-4bcc-8860-3bf5535c7605",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 22",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "df820547-2c08-4e4f-9b62-108d02c26ee4",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 23",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "669334e9-9882-458d-b644-d2016dae7dc2",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 24",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "8b528d74-7513-41e8-9b0e-eb536f7c01b3",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 25",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4a4d1537-95ec-445e-9917-e5a0e9ed2dfe",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 26",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "89ed11eb-8e49-44a6-8aba-eeb43b188a06",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 27",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "57e06c70-2bfd-499c-aa93-0b7144ee86f5",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 28",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3659b407-f0d7-4d18-b072-4689c505398f",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 29",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "eb57fce8-c91c-486c-af0b-805291937c2b",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 30",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "db72b9d3-febb-4b8b-9c5b-8ecd4b398982",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 31",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a2f122dd-ec53-4de0-91b5-0146dccbb919",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 32",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "541e6219-ce46-46d1-949c-e36075b2d981",
+        "provider": "openai-compatible-chat-f420ec92-9e0f-45d3-88da-e48038526bdf",
+        "name": "Key 33",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3cd2e28f-bc7a-493a-ad4c-67c863646688",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ef867af5-ee02-4da3-a43f-915ae1fcef4c",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d86f02b5-4edb-49b7-ad39-aac3c15dc66f",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3e0cf6c5-d87a-49e3-8d5b-0297d2e3b8a3",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d3cb8fb9-a356-4e75-a539-64ccb498fc30",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1deadf47-f870-475e-ae0f-69d91538fab4",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "68d08ff8-f244-488d-8295-8009e07ba4c0",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "f1891a8b-9ced-41a6-b252-e6710a837df6",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a8b58d64-9812-4427-a6ba-45c2997a3e00",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 9",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "42b479e6-74b4-4159-a821-ac3d2f36a8af",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 10",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d916d80a-ce5a-49be-8777-c06cffa5fcf7",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 11",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e08bb732-7484-4a5b-ae4f-a528f6463065",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 12",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "f918c525-5407-45d5-a5c4-45f09d58e860",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 13",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "18e358f7-db55-480c-a196-5317859a38b1",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 14",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e9b3806f-c859-45a0-a199-c1865c1dfa98",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 15",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "80fbabeb-3dcc-438f-9e50-caee5ad5417a",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 16",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "54962e71-c55c-46af-b513-f24621bb9a0d",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 17",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3f541d69-edd8-4546-95c7-9e36dd2169b9",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 18",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4a413682-6a8c-42e7-9647-3eb427cb6402",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 19",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "286b5b91-64c7-4212-9cad-f2860d100f3c",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 20",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b32868b5-efbb-4692-a483-5eead9cf36af",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 21",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e7977098-adfd-4d31-b8d2-1b47f17d2047",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 22",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "f3df0361-d47e-49fd-bbcd-dd425af29b25",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 23",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "337cf8dc-2b30-4e2e-b980-74cccdacc1a8",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 24",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "277ba0d9-a7a7-44e5-92fc-2994e4ce6624",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 25",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "50bf1357-141e-4c4a-9fea-1da291fed011",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 26",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6369971b-6143-4655-a4b3-7c4cdeaa0e0b",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 27",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "33eee5ae-dec5-47bb-a0af-e361920ebe5b",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 28",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "5207f78e-918e-43ed-a9d7-f5688a02167d",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 29",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "f12fe7f3-68da-4963-8fb2-6abef6db7737",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 30",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3d4360a8-40f9-4e47-8bbe-58cf50250329",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 31",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "9a4f453d-b510-4091-9892-ea7a572b4129",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 32",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "c11cbd1d-fe74-4516-a56d-3ca28f3335c0",
+        "provider": "openai-compatible-chat-0572363f-4d1a-4c40-a4fe-e46f7f1e4fdf",
+        "name": "Key 33",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "9a1666e1-39aa-4d32-9437-395b0359dcd6",
+        "provider": "gemini",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "12c7629c-daf1-4d34-934b-38cbcd6b27e2",
+        "provider": "gemini",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ea6666fa-a164-4d36-a6a4-d8c29e95569d",
+        "provider": "gemini",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1d1651ac-68bc-48b9-9252-86928a62efae",
+        "provider": "gemini",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "54c16eb2-fcef-4a8c-b76d-d3ee360f3e7d",
+        "provider": "gemini",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ef1e390d-1fcc-456e-9ac0-50d63163200d",
+        "provider": "gemini",
+        "name": "Key 6",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "38d91686-54e5-46d7-af4a-2473f4f930f7",
+        "provider": "gemini",
+        "name": "Key 7",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4d4b35e1-b08e-4b1c-9233-2639f9c27500",
+        "provider": "gemini",
+        "name": "Key 8",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "4486cee8-0c7b-44a6-8ad1-66c13d4c75f9",
+        "provider": "gemini",
+        "name": "Key 9",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "63e1ac46-5f35-4c43-aa27-d92959e126b8",
+        "provider": "gemini",
+        "name": "Key 10",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "9e00e2c9-a8bd-45e4-9759-7262591611a7",
+        "provider": "gemini",
+        "name": "Key 11",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "8f363d3c-0beb-4c56-baab-a5dc7268557e",
+        "provider": "gemini",
+        "name": "Key 12",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e177f37b-1462-4b6f-a245-18b74bc8d667",
+        "provider": "gemini",
+        "name": "Key 13",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "5d6b8c9f-2701-4c86-97e6-676d52d9dea6",
+        "provider": "gemini",
+        "name": "Key 14",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "8c5139b0-554d-44ed-9dad-1b84130bb251",
+        "provider": "gemini",
+        "name": "Key 15",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6ebce892-c1d6-4a25-8833-ee6968eba629",
+        "provider": "gemini",
+        "name": "Key 16",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "69a529f4-fc65-435d-9ae3-2cd87a70c61e",
+        "provider": "gemini",
+        "name": "Key 17",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cadbef38-1c26-4a20-b3c2-3ce472251f46",
+        "provider": "gemini",
+        "name": "Key 18",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1f6b43ed-a585-4621-8370-ab3014451281",
+        "provider": "gemini",
+        "name": "Key 19",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cf8fdd58-44db-4b45-88d0-194a1e806b57",
+        "provider": "gemini",
+        "name": "Key 20",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "709842e5-36f6-4a47-aa1d-ebb82005818d",
+        "provider": "gemini",
+        "name": "Key 21",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "b0165802-05be-4020-8dfd-b5c915e46d39",
+        "provider": "gemini",
+        "name": "Key 22",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "cc428c8e-b057-4081-abd2-0ad79f1c5ead",
+        "provider": "gemini",
+        "name": "Key 23",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "da22452c-a585-4c0c-b092-3a98a05f8c1c",
+        "provider": "gemini",
+        "name": "Key 24",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "e8fba70d-9778-48ee-91c8-5a9e460f563b",
+        "provider": "gemini",
+        "name": "Key 25",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a8c2ebaa-ec44-47c7-8fea-b543ab51c4ab",
+        "provider": "gemini",
+        "name": "Key 26",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2593a4e3-3bcb-4efd-a8cb-90e3f316c858",
+        "provider": "gemini",
+        "name": "Key 27",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "13eb2c19-f293-4409-88b5-d5c291bb6019",
+        "provider": "gemini",
+        "name": "Key 28",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d8007800-0e4f-4c7b-8289-bcee053a2650",
+        "provider": "gemini",
+        "name": "Key 29",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "eaebcd8a-34dd-4752-abb5-57eaf434c616",
+        "provider": "gemini",
+        "name": "Key 30",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "97099b85-84be-4e11-962f-b9e703f0b3f0",
+        "provider": "gemini",
+        "name": "Key 31",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "1b624770-5a38-44d0-92cb-e977725550c5",
+        "provider": "gemini",
+        "name": "Key 32",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2207481f-0c0f-4285-82d3-6fbcbb1c5cf6",
+        "provider": "gemini",
+        "name": "Key 33",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "ed7a555c-8c3a-493a-8d10-cdad9ea2dd4b",
+        "provider": "gemini",
+        "name": "Key 34",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "c07126bf-6b24-4142-bc63-3c6b29e2c8b1",
+        "provider": "nvidia",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "02e423a2-0747-4f16-8ad5-5bd4899e0a11",
+        "provider": "nvidia",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "18d15f21-ac43-4e0b-9b37-b3519aedb99f",
+        "provider": "nvidia",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "2ede70a8-2cba-46b5-96b0-721773037f21",
+        "provider": "nvidia",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6710ba0b-1efe-4332-a591-840fab4e6429",
+        "provider": "nvidia",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "a4ff72c1-8e6b-4978-8bc4-865cdc2c3a71",
+        "provider": "openai-compatible-chat-12c911ac-6147-4c48-a6a6-38208ceb3b94",
+        "name": "Key 1",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "83e77582-465c-48db-80a8-614124713777",
+        "provider": "openai-compatible-chat-12c911ac-6147-4c48-a6a6-38208ceb3b94",
+        "name": "Key 2",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "d26c443d-a1a4-4557-abd0-91d37306fb01",
+        "provider": "openai-compatible-chat-12c911ac-6147-4c48-a6a6-38208ceb3b94",
+        "name": "Key 3",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "6f756490-4aa0-476e-8416-c24f3fb606ce",
+        "provider": "openai-compatible-chat-12c911ac-6147-4c48-a6a6-38208ceb3b94",
+        "name": "Key 4",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      },
+      {
+        "id": "3ca90209-0f02-4bb7-96e5-ea5898aa88c9",
+        "provider": "openai-compatible-chat-12c911ac-6147-4c48-a6a6-38208ceb3b94",
+        "name": "Key 5",
+        "isActive": true,
+        "status": "ok",
+        "rateLimitedUntil": null
+      }
+    ],
+    "usage_counts": {}
+  }
+}

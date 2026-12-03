@@ -1,0 +1,75 @@
+{
+  "297a58d72cec": {
+    "id": "297a58d72cec",
+    "title": "Test approval",
+    "detail": "Can codr0 test?",
+    "status": "pending",
+    "created_at": "2026-11-26T02:51:15.110068+00:00"
+  },
+  "a3ab26969056": {
+    "id": "a3ab26969056",
+    "title": "Test approval",
+    "detail": "Can codr0 test?",
+    "status": "approved",
+    "created_at": "2026-11-26T02:51:52.539863+00:00",
+    "decided_at": "2026-11-26T02:51:54.643495+00:00"
+  },
+  "f9133e8a17ab": {
+    "id": "f9133e8a17ab",
+    "title": "اتصال به GitHub",
+    "detail": "کاربر می‌خواهد کدر0 را به GitHub وصل کند تا بتواند برنچ codr0 بسازد و به ریپو دسترسی داشته باشد. برای این کار نیاز به توکن یا دسترسی GitHub است.",
+    "status": "approved",
+    "created_at": "2026-11-26T03:46:11.446732+00:00",
+    "decided_at": "2026-11-26T03:47:00.466570+00:00"
+  },
+  "332e90d9f183": {
+    "id": "332e90d9f183",
+    "title": "عنوان درخواست",
+    "detail": "توضیح دقیق + تحلیل ریسک",
+    "status": "approved",
+    "created_at": "2026-11-27T02:29:02.024997+00:00",
+    "decided_at": "2026-11-27T02:53:27.418282+00:00"
+  },
+  "89cd9bb197ef": {
+    "id": "89cd9bb197ef",
+    "title": "Dispatch task to NullClaw",
+    "detail": "task: Write outbox test reply for update 999004",
+    "status": "approved",
+    "created_at": "2026-11-27T02:46:02.524592+00:00",
+    "decided_at": "2026-11-27T02:53:28.250996+00:00"
+  },
+  "1329e2e8034b": {
+    "id": "1329e2e8034b",
+    "title": "UAC+DAV [YELLOW]: github-repo-branch",
+    "detail": "Agent: muss/codr0\nTarget: github-repo-branch (Risk: YELLOW)\nAgent Claim: نیاز به ساخت برنچ جدید برای کدهای فاز ۱ دارم\nTarget State: توکن گیت‌هاب ست نشده، ریپوی هدف هنوز مشخص نیست\nDAV Oracle: در صورت تایید بدون تعیین نام ریپو، درخواست با خطای احراز هویت برمی‌گردد؛ بهتر است اول نام ریپو مشخص شود.\nRef: f97629aa",
+    "status": "approved",
+    "created_at": "2026-11-27T04:00:02.419951+00:00",
+    "decided_at": "2026-11-27T04:00:15.381480+00:00"
+  },
+  "51e0f84d": {
+    "id": "51e0f84d",
+    "title": "دسترسی به github-repo-branch",
+    "detail": "درخواست ساخت شاخه جدید برای بارگذاری کدهای فاز اول",
+    "dav_note": "• ادعای ایجنت: درخواست ساخت شاخه جدید برای بارگذاری کدهای فاز اول\n• وضعیت واقعی مقصد: توکن گیت‌هاب هنوز در سیستم ثبت نشده و نام ریپازیتوری مقصد نامشخص است.\n• پیش‌بینی پیامد (اوراکل): در صورت تایید فعلی، عملیات به دلیل نبود توکن متوقف می‌شود؛ پیشنهاد می‌شود ابتدا ریپو و توکن تعریف شوند.",
+    "agent": "muss/codr0",
+    "target": "github-repo-branch",
+    "risk": "YELLOW",
+    "dav_opened": true,
+    "status": "approved",
+    "created_at": "2026-11-27T04:05:44.358655+00:00",
+    "decided_at": "2026-11-27T04:06:54.992039+00:00"
+  },
+  "3f1da14c": {
+    "id": "3f1da14c",
+    "title": "دسترسی به 0b.ykno.ir-webhook",
+    "detail": "انتقال کامل دروازه UAC به دامنه اختصاصی 0b.ykno.ir انجام شد.",
+    "dav_note": "• ادعای ایجنت: انتقال کامل دروازه UAC به دامنه اختصاصی 0b.ykno.ir انجام شد.\n• وضعیت واقعی مقصد: گواهی SSL فعال است و سرویس مستقل روی پورت 8010 شنود می‌کند.\n• پیش‌بینی پیامد (اوراکل): این تست فقط برای اطمینان از کارکرد دکمه‌های تایید و تحلیل DAV روی دامنه جدید است.",
+    "agent": "governance/uac-core",
+    "target": "0b.ykno.ir-webhook",
+    "risk": "GREEN",
+    "dav_opened": false,
+    "status": "approved",
+    "created_at": "2026-11-27T04:19:34.129487+00:00",
+    "decided_at": "2026-11-27T04:22:27.726359+00:00"
+  }
+}

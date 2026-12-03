@@ -1,0 +1,17 @@
+[Unit]
+Description=codr0 gateway
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/srv/muse-team/agents/codr0
+EnvironmentFile=/srv/muse-team/agents/codr0/.env
+ExecStart=/usr/bin/python3 /srv/muse-team/agents/codr0/gateway.py
+Restart=on-failure
+RestartSec=5
+# Small sandbox, about 200-300 MB
+MemoryMax=300M
+
+[Install]
+WantedBy=multi-user.target

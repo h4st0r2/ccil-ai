@@ -1,0 +1,61 @@
+{
+  "server_id": "mere-cat",
+  "repos": {
+    "infra": {
+      "label": "GitHub #1 (Infra & Core)",
+      "local_dir": "/srv/ccil/services/swp/staging/repo-infra",
+      "vault_token_key": "github_infra_token",
+      "remote_url": "",
+      "branch": "main",
+      "sources": [
+        {"src": "/srv/ccil/registry/raw-en", "dst": "registry/raw-en"},
+        {"src": "/srv/ccil/registry/compile_registry.py", "dst": "registry/compile_registry.py"},
+        {"src": "/srv/ccil/services/uac/engine.py", "dst": "services/uac/engine.py"},
+        {"src": "/srv/ccil/services/uac/battery.py", "dst": "services/uac/battery.py"},
+        {"src": "/srv/ccil/services/uac/uac_gateway.py", "dst": "services/uac/uac_gateway.py"},
+        {"src": "/srv/ccil/services/uac/policies.json", "dst": "services/uac/policies.json"},
+        {"src": "/srv/ccil/services/dav/oracle_horizon.py", "dst": "services/dav/oracle_horizon.py"},
+        {"src": "/srv/ccil/services/mcp-hub/mcp_hub.py", "dst": "services/mcp-hub/mcp_hub.py"},
+        {"src": "/srv/ccil/services/mcp-hub/mcp_routes.json", "dst": "services/mcp-hub/mcp_routes.json"},
+        {"src": "/srv/ccil/services/swp/swp_engine.py", "dst": "services/swp/swp_engine.py"},
+        {"src": "/etc/nginx/sites-enabled", "dst": "system/nginx"},
+        {"src": "/etc/systemd/system", "dst": "system/systemd", "pattern": "ccil-*"}
+      ]
+    },
+    "assets": {
+      "label": "GitHub #2 (Agents & Skills)",
+      "local_dir": "/srv/ccil/services/swp/staging/repo-assets",
+      "vault_token_key": "github_assets_token",
+      "remote_url": "",
+      "branch": "main",
+      "sources": [
+        {"src": "/srv/ccil/muss/ment", "dst": "muss/ment", "exclude": ["reports"]},
+        {"src": "/srv/ccil/muss/shared", "dst": "muss/shared"},
+        {"src": "/srv/ccil/nuls/instances/gate/workspace/skills", "dst": "nuls/gate/skills"}
+      ]
+    }
+  },
+  "drives": {
+    "hot_offload": {
+      "label": "GDrive #1 (Hot Offload)",
+      "vault_sa_key": "gdrive_sa_primary",
+      "folder_id": "",
+      "watch_dirs": [
+        "/srv/ccil/services/swp/offload/inbox",
+        "/srv/ccil/services/swp/offload/nullclaw-out"
+      ],
+      "min_age_minutes": 30,
+      "delete_after_upload": true
+    },
+    "cold_archive": {
+      "label": "GDrive #2 (Cold Archive)",
+      "vault_sa_key": "gdrive_sa_archive",
+      "folder_id": "",
+      "archive_sources": [
+        "/srv/ccil/services/uac/decisions.db",
+        "/srv/ccil/services/dav/oracle.db",
+        "/srv/ccil/muss/ment/reports/latest.json"
+      ]
+    }
+  }
+}

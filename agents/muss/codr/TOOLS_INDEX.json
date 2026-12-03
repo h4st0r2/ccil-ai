@@ -1,0 +1,6 @@
+{
+  "agent": "eng/codr",
+  "tools": [
+    "code_search"
+  ]
+}
