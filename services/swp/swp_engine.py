@@ -1,16 +1,30 @@
-#!/usr/bin/env python3
-import base64, json, mimetypes, os, shutil, subprocess, sys, time, urllib.parse, urllib.request, uuid
-from datetime import datetime, timezone
-from pathlib import Path
+def _ensure_yearly_history_repo(cfg: dict) -> dict:
+    import sqlite3
+    from datetime import datetime, timezone
+    from pathlib import Path
+    from funcs.swp_accounts import get_account_with_secret, ensure_github_repo
+    yr = datetime.now(timezone.utc).year
+    yh = cfg.get("repos", {}).get("yearly_history")
+    if yh and "repo_template" in yh:
+        expected_repo = yh["repo_template"].format(year=yr)
+        if expected_repo not in yh.get("remote_url", ""):
+            alias = yh.get("account_alias", "gh-hrs3")
+            acc, tok = get_account_with_secret(alias)
+            user = (acc or {}).get("config", {}).get("username", "h4st0r3").strip()
+            if tok:
+                ensure_github_repo(user, expected_repo, tok, private=True)
+            yh["label"] = f"GitHub #3 Private ({expected_repo}: Dynamic Yearly Archive)"
+            yh["local_dir"] = f"/srv/ccil/services/swp/staging/repo-history-{yr}"
+            yh["remote_url"] = f"https://github.com/{user}/{expected_repo}.git"
+            Path("/srv/ccil/services/swp/swp_config.json").write_text(json.dumps(cfg, ensure_ascii=False, indent=2), encoding="utf-8")
+            swp_db = Path("/srv/ccil/services/swp/compiled/swp.db")
+            if swp_db.exists():
+                conn = sqlite3.connect(swp_db)
+                conn.execute("UPDATE routes SET config_json=? WHERE route_id='yearly_history' AND kind='repo'", (json.dumps(yh, ensure_ascii=False),))
+                conn.commit()
+                conn.close()
+    return cfg
 
-sys.path.insert(0, "/srv/ccil/services/swp/vault")
-import vault_manager
-
-SWP_DIR = Path("/srv/ccil/services/swp")
-CFG_FILE = SWP_DIR / "swp_config.json"
-STATE_FILE = SWP_DIR / "swp_state.json"
-UAC_ENV = Path("/srv/ccil/services/uac/.env")
-RLM = "\u200f"
 
 def load_state() -> dict:
     if STATE_FILE.exists():

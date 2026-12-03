@@ -1,37 +1,100 @@
 {
   "server_id": "mere-cat",
   "repos": {
-    "infra": {
-      "label": "GitHub #1 (Infra & Core)",
-      "local_dir": "/srv/ccil/services/swp/staging/repo-infra",
-      "vault_token_key": "github_infra_token",
-      "remote_url": "",
+    "core_private": {
+      "label": "GitHub #2 Private (ccil-ai-p Core & Defaults)",
+      "account_alias": "gh-hrs2",
+      "vault_token_key": "github_hrs2_token",
+      "local_dir": "/srv/ccil/release/ccil-ai",
+      "remote_url": "https://github.com/h4st0r2/ccil-ai-p.git",
       "branch": "main",
       "sources": [
-        {"src": "/srv/ccil/registry/raw-en", "dst": "registry/raw-en"},
-        {"src": "/srv/ccil/registry/compile_registry.py", "dst": "registry/compile_registry.py"},
-        {"src": "/srv/ccil/services/uac/engine.py", "dst": "services/uac/engine.py"},
-        {"src": "/srv/ccil/services/uac/battery.py", "dst": "services/uac/battery.py"},
-        {"src": "/srv/ccil/services/uac/uac_gateway.py", "dst": "services/uac/uac_gateway.py"},
-        {"src": "/srv/ccil/services/uac/policies.json", "dst": "services/uac/policies.json"},
-        {"src": "/srv/ccil/services/dav/oracle_horizon.py", "dst": "services/dav/oracle_horizon.py"},
-        {"src": "/srv/ccil/services/mcp-hub/mcp_hub.py", "dst": "services/mcp-hub/mcp_hub.py"},
-        {"src": "/srv/ccil/services/mcp-hub/mcp_routes.json", "dst": "services/mcp-hub/mcp_routes.json"},
-        {"src": "/srv/ccil/services/swp/swp_engine.py", "dst": "services/swp/swp_engine.py"},
-        {"src": "/etc/nginx/sites-enabled", "dst": "system/nginx"},
-        {"src": "/etc/systemd/system", "dst": "system/systemd", "pattern": "ccil-*"}
+        {
+          "src": "/srv/ccil/bots",
+          "dst": "bots"
+        },
+        {
+          "src": "/srv/ccil/services",
+          "dst": "services",
+          "exclude": [
+            "vault",
+            "staging",
+            "raw",
+            "logs",
+            "offload",
+            "compiled"
+          ]
+        },
+        {
+          "src": "/srv/ccil/docs",
+          "dst": "docs"
+        },
+        {
+          "src": "/srv/ccil/defaults",
+          "dst": "defaults"
+        }
       ]
     },
-    "assets": {
-      "label": "GitHub #2 (Agents & Skills)",
-      "local_dir": "/srv/ccil/services/swp/staging/repo-assets",
-      "vault_token_key": "github_assets_token",
-      "remote_url": "",
+    "core_public_release": {
+      "label": "GitHub #2 Public (ccil-ai Stable/Beta Releases)",
+      "account_alias": "gh-hrs2",
+      "vault_token_key": "github_hrs2_token",
+      "local_dir": "/srv/ccil/release/ccil-ai",
+      "remote_url": "https://github.com/h4st0r2/ccil-ai.git",
+      "branch": "main",
+      "release_only": true
+    },
+    "personal_memory": {
+      "label": "GitHub #3 Private (ccil-mmory: Skills, Personas & LTM)",
+      "account_alias": "gh-hrs3",
+      "vault_token_key": "github_hrs3_token",
+      "local_dir": "/srv/ccil/services/swp/staging/repo-mmory",
+      "remote_url": "https://github.com/h4st0r3/ccil-mmory.git",
       "branch": "main",
       "sources": [
-        {"src": "/srv/ccil/muss/ment", "dst": "muss/ment", "exclude": ["reports"]},
-        {"src": "/srv/ccil/muss/shared", "dst": "muss/shared"},
-        {"src": "/srv/ccil/nuls/instances/gate/workspace/skills", "dst": "nuls/gate/skills"}
+        {
+          "src": "/srv/ccil/muss/spokesperson/ltm_memory.json",
+          "dst": "memory/muss_ltm.json"
+        },
+        {
+          "src": "/srv/ccil/muss/ment/persona.md",
+          "dst": "personas/ment_persona.md"
+        },
+        {
+          "src": "/srv/ccil/nuls/instances/gate/workspace/SOUL.md",
+          "dst": "personas/gate_soul.md"
+        },
+        {
+          "src": "/srv/ccil/agents",
+          "dst": "skills_snapshot",
+          "exclude": [
+            "__pycache__",
+            "*.pyc",
+            "*.bin",
+            "learned",
+            "*.db",
+            "*.log"
+          ]
+        }
+      ]
+    },
+    "yearly_history": {
+      "label": "GitHub #3 Private (ccil-history-2026: Dynamic Yearly Archive)",
+      "account_alias": "gh-hrs3",
+      "vault_token_key": "github_hrs3_token",
+      "repo_template": "ccil-history-{year}",
+      "local_dir": "/srv/ccil/services/swp/staging/repo-history-2026",
+      "remote_url": "https://github.com/h4st0r3/ccil-history-2026.git",
+      "branch": "main",
+      "sources": [
+        {
+          "src": "/var/www/ccil-exports/sessions",
+          "dst": "sessions"
+        },
+        {
+          "src": "/srv/ccil/compiled_context",
+          "dst": "compiled_context"
+        }
       ]
     }
   },

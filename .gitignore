@@ -1,18 +1,25 @@
-__pycache__/
-*.pyc
-*.db
-*.sqlite*
+# Sensitive & Runtime Files
 .env
-*.bak*
-*.bin
-*.shm
-*.wal
-.master_key
-state/
-logs/
-exports/
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.key
+*.pem
 vault/
-staging/
-openmausbot-data/
-_archive_legacy/
-repos/
+secrets*
+auth.json
+*credentials*
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.bak*
+
+# Python & Node
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
