@@ -1,6 +1,13 @@
-import json
+#!/usr/bin/env python3
+import hashlib, json, os, re, shutil, sqlite3, subprocess, sys, time, urllib.request
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
-CFG_FILE = Path("/srv/ccil/services/swp/swp_config.json")
+
+SWP_DIR = Path("/srv/ccil/services/swp")
+CFG_FILE = SWP_DIR / "swp_config.json"
+STATE_FILE = SWP_DIR / "swp_state.json"
+OFFLOAD_INBOX = SWP_DIR / "offload" / "inbox"
+TEHRAN_TZ = timezone(timedelta(hours=3, minutes=30))
 def _ensure_yearly_history_repo(cfg: dict) -> dict:
     import sqlite3
     from datetime import datetime, timezone

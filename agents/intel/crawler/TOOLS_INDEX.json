@@ -1,8 +1,0 @@
-{
-  "agent": "intel/crawler",
-  "tools": [
-    "web_extract",
-    "gh_search",
-    "link_mapper"
-  ]
-}

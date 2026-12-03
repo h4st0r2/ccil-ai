@@ -1,6 +1,0 @@
-{
-  "agent": "muss/dbugr",
-  "tools": [
-    "quick_audit"
-  ]
-}

@@ -18,7 +18,7 @@ SERVICES = [
 ]
 
 def _get_tg_creds():
-    token, chat_id = "", "123456789"
+    token, chat_id = "", "274004907"
     env_p = BASE / "services/uac/.env"
     if env_p.exists():
         for line in env_p.read_text(encoding="utf-8", errors="ignore").splitlines():

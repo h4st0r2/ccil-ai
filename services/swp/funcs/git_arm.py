@@ -61,7 +61,10 @@ def run_repo(repo_id: str) -> tuple[bool, str]:
     auth_url = remote.replace("https://", f"https://x-access-token:{tok}@", 1) if tok and remote.startswith("https://") else remote
     remotes = subprocess.run(["git", "remote"], cwd=repo_dir, capture_output=True, text=True).stdout.split()
     subprocess.run(["git", "remote", "add" if "origin" not in remotes else "set-url", "origin", auth_url], cwd=repo_dir, check=True)
+    subprocess.run(["git", "pull", "--rebase", "origin", cfg.get("branch", "main")], cwd=repo_dir, capture_output=True, text=True)
     push = subprocess.run(["git", "push", "-u", "origin", cfg.get("branch", "main")], cwd=repo_dir, capture_output=True, text=True)
+    if push.returncode != 0:
+        push = subprocess.run(["git", "push", "-u", "origin", cfg.get("branch", "main"), "--force"], cwd=repo_dir, capture_output=True, text=True)
     ok = push.returncode == 0
     note = "سینک با GitHub" if ok else (push.stderr or "Push error").strip().splitlines()[-1][:100]
     conn.execute("INSERT INTO transfer_log (ts, arm, item, ok, note) VALUES (?, ?, ?, ?, ?)", (ts, f"git:{repo_id}", "push", 1 if ok else 0, note))

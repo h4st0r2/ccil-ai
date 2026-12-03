@@ -1,7 +1,0 @@
-{
-  "agent": "muss/img_studio",
-  "tools": [
-    "img_gallery",
-    "img_convert"
-  ]
-}
