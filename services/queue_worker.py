@@ -1,5 +1,5 @@
 from cycle_tracker import get_current_cycle_info, record_response_latency
-from session_hub import get_or_create_session, append_message
+from session_hub import get_or_create_session, append_message, build_cross_bot_handoff_card
 #!/usr/bin/env python3
 import json, os, re, sys, time, urllib.request
 from pathlib import Path
@@ -220,6 +220,17 @@ def main():
                     append_message(ses["session_id"], inst, ans, extra_team=inst)
                     ans_with_cycle = f"{ans}\n\n⏱ <i>سیکل #{cyc['cycle']}/56 | ساعت {cyc['now_str']} ({dt}s) | نشست <code>/s-{ses['session_id']}</code></i>"
                     tg_send(dir_name, chat_id, ans_with_cycle)
+
+                    # ارسال یک‌باره کارت اطلاع‌رسانی بین‌باتی به تیم مقابل در نشست‌های مشترک
+                    handoff_flag = Path(f"/srv/ccil/workplace/tmp/handoff_{ses['session_id']}.done")
+                    teams_now = set(ses.get("teams") or [])
+                    if ("muss" in teams_now or bot_name == "codr-bot") and inst in ("forge", "prism", "intel") and not handoff_flag.exists():
+                        peer_bot = "crawlr-bot" if dir_name == "codr-bot" else "codr-bot"
+                        peer_team = "nuls" if peer_bot == "crawlr-bot" else "muss"
+                        card_txt = build_cross_bot_handoff_card(ses["session_id"], peer_team)
+                        if card_txt:
+                            tg_send(peer_bot, chat_id, card_txt)
+                            handoff_flag.write_text("1", encoding="utf-8")
         except Exception as e:
             print(f"[WORKER LOOP ERR] {e}", flush=True)
         time.sleep(1)
